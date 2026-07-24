@@ -34,7 +34,7 @@ function App() {
      passwordRef.current?.select();
      passwordRef.current?.setSelectionRange(0, 101);
 
-     // it's copy the output (window obj only use in react not in nod.js, because node.js work in servers & there window obj is not present)
+     // it's copy the output (window obj only use in react not in nod.js, because next.js work in servers & there window obj is not present)
     window.navigator.clipboard.writeText(password)
   },[password])
 
@@ -96,3 +96,15 @@ export default App
 //                  => Or means it's only update the function using dependesies
 //                  => there Dependency doesn't change → Same function is reused.
 //                  => remembers the function or store in cache or store in memory
+
+///----useEffect()----
+// => It is used to perform side effects (such as API calls, timers, event listeners, or DOM updates) after a React component renders, and it lets you control when those effects run using the dependency array.
+
+// Syntax                          -- runs
+//useEffect(() => {})	                After every render
+//useEffect(() => {}, [])	            Only once when the component mounts
+//useEffect(() => {}, [count])	      When count changes
+
+
+/// Component mount means:-
+//A component is created and displayed on the screen for the first time.
