@@ -21,5 +21,4 @@ export default useCurrencyInfo;
 // => It tells React:-
 // => "Please update the 'state' after this function finishes."
 
-//--- when we call any 'api', data is comes in 'string formate', we need to change that into 'json formate'
-
+//--- when we call any 'api', data is comes in 'string formate', we need to change that into 'json formate '
