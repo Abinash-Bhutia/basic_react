@@ -9,3 +9,6 @@ function User() {
 }
 
 export default User
+
+/// --- notes:
+// useParams() is a React Router hook that is used to read dynamic values from the URL.

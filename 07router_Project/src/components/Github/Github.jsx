@@ -32,12 +32,15 @@ export const githubInfoLoader = async () => {
 
 // useLoaderData() is a React Router hook used to access the data returned by a loader function.
 
+// useEffect() => Fetches data after the component renders
+
 // --- Why do we use useLoaderData()?
 
 // Instead of fetching data inside useEffect(), React Router can fetch the data before the component is rendered.
 
 // This means:
 
+// ✅ Gets data before the component renders
 // ✅ Data is ready when the page loads.
 // ✅ No loading state caused by waiting for useEffect.
 // ✅ Keeps fetching logic separate from the UI.

@@ -16,4 +16,5 @@ function Layout() {
 export default Layout
 
 /// Notes: 
-// <Outlet /> => where we use 'outlet' there we can can change the things dynamically. other things are as usall as layout
+// <Outlet /> => where we use 'outlet' there we can change the things dynamically using router. other things are as usall as layout
+// or Display the child route inside the parent layout.
