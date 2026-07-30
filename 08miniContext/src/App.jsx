@@ -16,3 +16,5 @@ function App() {
 }
 
 export default App
+
+/// syntax for access the context => we need to wrap the components with <UserContextProvider>
