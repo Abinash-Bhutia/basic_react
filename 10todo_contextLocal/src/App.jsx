@@ -77,7 +77,7 @@ export default App
 
 
 /// Q. => why we are using filter() for remove somethng, not using map()
-// Ans - Because filter() can remove the elements form any array with the conditions but, map() can modify the data or aaray can't remove the elements.
+// Ans - Because filter() can remove the elements form any array with the conditions but, map() can modify the data or aaray can't remove the element.
 
 
 /// filter() -> it access all the elements in a array
